@@ -2,13 +2,13 @@
 
 A curated[^curation_details] list of awesome resources on the "Ten Simple Rules" article series[^definition_ten_simple_rules].
 
-![](./assets/tsr.svg) [^image_attribution]
+![](./assets/tsr.jpg) [^image_attribution]
 
 [^definition_ten_simple_rules]: The **Ten Simple Rules** series is a long-running collection of editorial articles published primarily in [PLOS Computational Biology](https://journals.plos.org/ploscompbiol/), in which experienced researchers distill practical guidance for scientific careers, computational research, software, data stewardship, writing, training, and community-building into concise lists of ten rules each. Launched by founding editor-in-chief [Philip E. Bourne](https://en.wikipedia.org/wiki/Philip_Bourne) in 2005 with "Ten Simple Rules for Getting Published," the series has grown to span hundreds of contributions and is indexed in the PLOS Collection. The format is widely imitated across other journals as a vehicle for community-sourced best-practice guidance. CITATION: PLOS Computational Biology. "Ten Simple Rules Collection." PLOS, accessed April 27, 2026..
 
 [^curation_details]: This list follows specific scoping guidelines. **Collections & Indexes** points to canonical lists of the series. **Foundational Articles & Frameworks** lists complementary non-rules papers (Best Practices, Good Enough Practices, Barely Sufficient Practices) commonly cited alongside the series as conceptual anchors. **Computational Research & Reproducibility** covers rules papers on planning, recording, and sharing computational work. **Scientific Software & Code** covers rules on writing, reviewing, and sustaining research software. **Data Stewardship & Sharing** covers rules on managing, citing, and reusing scientific data. **Writing, Publishing & Communication** covers rules on papers, figures, referencing, and reviewing. **HPC & Infrastructure** covers rules on clusters, benchmarking, and sustainable infrastructure. **Training, Mentoring & Careers** covers rules on teaching, mentoring, and career navigation. **AI & Emerging Practice** covers recent rules papers on AI-assisted scientific work. **Meta** covers rules-about-rules and reflections on the series itself.
 
-[^image_attribution]: Image via Wikimedia Commons (CC0), credit: Clker-Free-Vector-Images (Pixabay). Source: <https://commons.wikimedia.org/wiki/File:Checklist-icon.svg>.
+[^image_attribution]: Image: [Clock tower of the Catedral Católica de Loja, Ecuador](https://commons.wikimedia.org/wiki/File:Clock_tower_of_the_Catedral_Cat%C3%B3lica_de_Loja,_Ecuador.jpg) by Martín Vasco, via Wikimedia Commons, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cropped to a banner from the original. Image Description: a cathedral clock tower showing ten o'clock.
 
 ## Contents
 
